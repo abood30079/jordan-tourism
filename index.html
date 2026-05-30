@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan Tourism Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<nav id="myNav">
+  <div class="logo">
+    <h2>Visit <span>Jordan</span></h2>
+  </div>
+  <ul id="navList">
+    <li><a href="#" onclick="openPage('homePage')" id="link1">Home</a></li>
+    <li><a href="#" onclick="openPage('aboutPage')" id="link2">About Us</a></li>
+    <li><a href="#" onclick="openPage('placesPage')" id="link3">Destinations</a></li>
+    <li><a href="#" onclick="openPage('galleryPage')" id="link4">Gallery</a></li>
+    <li><a href="#" onclick="openPage('contactPage')" id="link5">Contact Us</a></li>
+  </ul>
+  
+  <div id="burger" onclick="toggleNav()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+
+
+<div id="homePage" class="myPage">
+
+  <div class="hero-section">
+    <div class="hero-text">
+      <h1>Explore the Beauty of <span>Jordan</span></h1>
+      <p>From the ancient city of Petra to the calm waters of the Dead Sea, Jordan has something for everyone.</p>
+      <button onclick="openPage('placesPage')" class="main-btn">See Destinations</button>
+    </div>
+  </div>
+
+  
+  <div class="why-section">
+    <h2>Why Visit Jordan?</h2>
+    <div class="cards-row">
+      <div class="feature-card">
+        <div class="card-icon">🏛️</div>
+        <h3>Rich History</h3>
+        <p>Jordan is home to some of the oldest civilizations in the world, with thousands of years of history to explore.</p>
+      </div>
+      <div class="feature-card">
+        <div class="card-icon">🌿</div>
+        <h3>Natural Beauty</h3>
+        <p>From the red desert of Wadi Rum to the green valleys of Ajloun, Jordan's nature is stunning.</p>
+      </div>
+      <div class="feature-card">
+        <div class="card-icon">🍽️</div>
+        <h3>Amazing Food</h3>
+        <p>Try traditional Jordanian food like Mansaf, Knafeh, and Falafel — you won't forget the taste!</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="preview-section">
+    <h2>Top Places to Visit</h2>
+    <p class="sub-text">Here are some of the most popular destinations in Jordan</p>
+    <div class="places-preview">
+      <div class="place-card" onclick="openPage('placesPage')">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=75" alt="petra jordan">
+        <div class="place-info">
+          <h3>Petra</h3>
+          <p>One of the 7 wonders of the world</p>
+        </div>
+      </div>
+      <div class="place-card" onclick="openPage('placesPage')">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=500&q=75" alt="wadi rum">
+        <div class="place-info">
+          <h3>Wadi Rum</h3>
+          <p>The Valley of the Moon</p>
+        </div>
+      </div>
+      <div class="place-card" onclick="openPage('placesPage')">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=75" alt="dead sea">
+        <div class="place-info">
+          <h3>Dead Sea</h3>
+          <p>Lowest point on Earth</p>
+        </div>
+      </div>
+    </div>
+    <button onclick="openPage('placesPage')" class="main-btn" style="margin-top: 30px;">View All</button>
+  </div>
+
+  <footer>
+    <p>© 2025 Visit Jordan | Made for Web Design Course Project</p>
+  </footer>
+</div>
+
+
+
+<div id="aboutPage" class="myPage" style="display:none">
+
+  <div class="page-header">
+    <h1>About Us</h1>
+    <p>Learn more about this project and the people behind it</p>
+  </div>
+
+  <div class="about-content">
+    <div class="about-text">
+      <h2>About This Website</h2>
+      <p>This website was created as a university project for the Web Design and Development course. The goal was to build a website that promotes internal tourism in Jordan and encourages Jordanians to explore their own country.</p>
+      <p>We chose Jordan because it has so many amazing places that even many Jordanians have never visited. We wanted to show how beautiful and rich our country is.</p>
+      <p>The website was built using HTML, CSS, and JavaScript without any frameworks. We tried to make it look good and work on different screen sizes.</p>
+    </div>
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1548191194-b3d4f051fd7d?w=600&q=80" alt="jordan landscape">
+    </div>
+  </div>
+
+  
+  <div class="team-section">
+    <h2>Our Team</h2>
+    <p class="sub-text">The students who worked on this project</p>
+    <div class="team-cards">
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="team member">
+        <h4>Ahmad Al-Masri</h4>
+        <p>HTML & JavaScript</p>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="team member">
+        <h4>Sara Khalil</h4>
+        <p>CSS & Design</p>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="team member">
+        <h4>Omar Badawi</h4>
+        <p>Content & Research</p>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="team member">
+        <h4>Lina Hassan</h4>
+        <p>Images & Gallery</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Visit Jordan | Made for Web Design Course Project</p>
+  </footer>
+</div>
+
+
+
+<div id="placesPage" class="myPage" style="display:none">
+
+  <div class="page-header">
+    <h1>Destinations</h1>
+    <p>Discover the most beautiful places in Jordan</p>
+  </div>
+
+  
+  <div class="filter-area">
+    <button class="filter-btn active-filter" onclick="filterCards(this, 'all')">All</button>
+    <button class="filter-btn" onclick="filterCards(this, 'historical')">Historical</button>
+    <button class="filter-btn" onclick="filterCards(this, 'nature')">Nature</button>
+    <button class="filter-btn" onclick="filterCards(this, 'city')">Cities</button>
+    <button class="filter-btn" onclick="filterCards(this, 'beach')">Beach</button>
+  </div>
+
+  <div class="all-places" id="allPlaces">
+
+    <div class="big-card" data-type="historical">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" alt="Petra">
+      <div class="card-body">
+        <span class="badge">Historical</span>
+        <h3>Petra</h3>
+        <p>Petra is one of the most famous archaeological sites in the world. It was built by the Nabataean people more than 2000 years ago. The city is carved directly into the rose-red cliffs and it is a UNESCO World Heritage Site. It is also one of the New Seven Wonders of the World.</p>
+        <p><strong>Location:</strong> Ma'an Governorate, Southern Jordan</p>
+      </div>
+    </div>
+
+    <div class="big-card" data-type="nature">
+      <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=600&q=75" alt="Wadi Rum">
+      <div class="card-body">
+        <span class="badge">Nature</span>
+        <h3>Wadi Rum</h3>
+        <p>Wadi Rum is a desert in southern Jordan known for its red sand and huge sandstone mountains. It is sometimes called the Valley of the Moon. Many movies were filmed here including The Martian and Lawrence of Arabia. You can camp under the stars and ride camels.</p>
+        <p><strong>Location:</strong> Aqaba Governorate, Southern Jordan</p>
+      </div>
+    </div>
+
+    <div class="big-card" data-type="nature">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=75" alt="Dead Sea">
+      <div class="card-body">
+        <span class="badge">Nature</span>
+        <h3>Dead Sea</h3>
+        <p>The Dead Sea is the lowest point on Earth at about 430 meters below sea level. The water is very salty so you can float easily without swimming. The mud from the Dead Sea is good for the skin. Many tourists come here for relaxation and health benefits.</p>
+        <p><strong>Location:</strong> Balqa Governorate, Western Jordan</p>
+      </div>
+    </div>
+
+    <div class="big-card" data-type="historical">
+      <img src="https://images.unsplash.com/photo-1556469559-7c67e3268e1a?w=600&q=75" alt="Jerash">
+      <div class="card-body">
+        <span class="badge">Historical</span>
+        <h3>Jerash</h3>
+        <p>Jerash is one of the best preserved Roman cities in the whole world. It has columns, temples, theaters, and old roads that are still standing after 2000 years. Every year there is a big festival in Jerash with cultural shows and events. It is only 50 km north of Amman.</p>
+        <p><strong>Location:</strong> Jerash Governorate, Northern Jordan</p>
+      </div>
+    </div>
+
+    <div class="big-card" data-type="city">
+      <img src="https://images.unsplash.com/photo-1572956479259-b04eb4339f06?w=600&q=75" alt="Amman">
+      <div class="card-body">
+        <span class="badge">City</span>
+        <h3>Amman</h3>
+        <p>Amman is the capital of Jordan and a very modern city. It has a mix of old history and new buildings. You can visit the Roman theater downtown, walk around Rainbow Street, and eat the best Kunafa in Sweileh. Amman is known for being safe and welcoming for visitors.</p>
+        <p><strong>Location:</strong> Amman Governorate, Central Jordan</p>
+      </div>
+    </div>
+
+    <div class="big-card" data-type="beach">
+      <img src="https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=600&q=75" alt="Aqaba">
+      <div class="card-body">
+        <span class="badge">Beach</span>
+        <h3>Aqaba</h3>
+        <p>Aqaba is Jordan's only city on the sea. It is on the Red Sea and has clear blue water and beautiful coral reefs. Many people go there for diving and snorkeling. The weather in Aqaba is warm almost all year which makes it a popular destination for Jordanians in winter too.</p>
+        <p><strong>Location:</strong> Aqaba Governorate, Southern Jordan</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Visit Jordan | Made for Web Design Course Project</p>
+  </footer>
+</div>
+
+
+
+<div id="galleryPage" class="myPage" style="display:none">
+
+  <div class="page-header">
+    <h1>Gallery</h1>
+    <p>Photos from around Jordan</p>
+  </div>
+
+  <div class="photo-grid">
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=75" alt="petra treasury">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=500&q=75" alt="wadi rum">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=75" alt="dead sea">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1556469559-7c67e3268e1a?w=500&q=75" alt="jerash columns">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1484627147104-f5197bcd6651?w=500&q=75" alt="aqaba sea">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=500&q=75" alt="dana reserve">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3?w=500&q=75" alt="jordan">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1548191194-b3d4f051fd7d?w=500&q=75" alt="jordan landscape">
+    </div>
+    <div class="photo-item" onclick="showPhoto(this)">
+      <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=500&q=75" alt="wadi mujib">
+    </div>
+  </div>
+
+  
+  <div id="photoPopup" style="display:none">
+    <div id="popupBox">
+      <button onclick="closePhoto()" id="closeBtn">X</button>
+      <img id="bigPhoto" src="" alt="">
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Visit Jordan | Made for Web Design Course Project</p>
+  </footer>
+</div>
+
+
+
+<div id="contactPage" class="myPage" style="display:none">
+
+  <div class="page-header">
+    <h1>Contact Us</h1>
+    <p>Have a question? Send us a message</p>
+  </div>
+
+  <div class="contact-area">
+
+    <div class="contact-info">
+      <h3>Get In Touch</h3>
+      <p>📍 Amman, Jordan</p>
+      <p>📞 +962 6 000 0000</p>
+      <p>✉️ visitjordan@email.com</p>
+      <p>🕐 Sunday to Thursday, 9am - 5pm</p>
+      <br>
+      <h3>Follow Us</h3>
+      <p>Facebook: /VisitJordan</p>
+      <p>Instagram: @visitjordan</p>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send a Message</h3>
+
+      <div class="form-field">
+        <label>Your Name *</label>
+        <input type="text" id="inputName" placeholder="Enter your name">
+      </div>
+
+      <div class="form-field">
+        <label>Email Address *</label>
+        <input type="email" id="inputEmail" placeholder="Enter your email">
+      </div>
+
+      <div class="form-field">
+        <label>Subject</label>
+        <select id="inputSubject">
+          <option value="">-- Choose --</option>
+          <option>Trip Planning</option>
+          <option>Petra Visit</option>
+          <option>Wadi Rum Camping</option>
+          <option>General Question</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label>Message *</label>
+        <textarea id="inputMsg" rows="5" placeholder="Write your message here..."></textarea>
+      </div>
+
+      <button onclick="sendMsg()" class="main-btn">Send Message</button>
+
+      
+      <p id="doneMsg" style="display:none; color:green; margin-top:15px; font-weight:600;">
+        ✓ Message sent! We will reply to you soon.
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Visit Jordan | Made for Web Design Course Project</p>
+  </footer>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
